@@ -1,1 +1,1 @@
-*[Intro](https://github.com/NisargaGG/TEST/wiki/Introduction)
+[Intro](https://github.com/NisargaGG/TEST/wiki/Introduction)
